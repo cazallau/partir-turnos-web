@@ -1,25 +1,37 @@
 # Partir Turnos — web de soporte y privacidad
 
-Repositorio independiente para preparar la futura web pública de información,
-soporte y privacidad de Partir Turnos.
+Web estática sin JavaScript, analítica, formularios ni dependencias externas.
 
-**Estado: contenido inicial. La web todavía no está publicada ni se ha activado GitHub Pages.**
+## URLs de publicación
 
-## Contenido
+- Inicio: https://cazallau.github.io/partir-turnos-web/
+- Soporte: https://cazallau.github.io/partir-turnos-web/soporte/
+- Privacidad: https://cazallau.github.io/partir-turnos-web/privacidad/
 
-- [`content/soporte.md`](content/soporte.md): descripción, contacto y preguntas frecuentes.
-- [`content/privacidad.borrador.md`](content/privacidad.borrador.md): borrador técnico de privacidad,
-  con apartados pendientes de confirmar. No es una política definitiva.
+GitHub Pages sirve la carpeta `docs/` de la rama `main`.
 
-Contacto público: **cazallauapps@gmail.com**.
+## Editar
 
-## Próximos pasos
+Los textos están en `content/`. Después de editarlos ejecuta:
 
-1. Completar y revisar los datos del responsable y el tratamiento del correo de soporte.
-2. Crear las páginas estáticas de información, soporte y privacidad.
-3. Revisar el contenido y activar GitHub Pages.
-4. Comprobar las URLs HTTPS públicas y enlazarlas desde App Store Connect y la app.
+```sh
+python3 scripts/build.py
+```
 
-No incluir aquí código privado de la app, credenciales, certificados, datos personales
-no destinados a publicación, ni información interna de la cuenta de desarrollador.
-Este repositorio solo contiene el contenido destinado a la futura web pública.
+Revisa y sube tanto el contenido como los HTML generados. Los estilos e icono se
+encuentran en `docs/assets/`. No introducir credenciales ni datos privados.
+
+## Mantenimiento de privacidad
+
+Responsable confirmado: Antonio Jesús Cazalla Ureña (España).
+Contacto: cazallauapps@gmail.com. El responsable atiende personalmente el buzón.
+Los mensajes de soporte deben eliminarse como máximo 12 meses después de resolver
+la consulta, salvo obligaciones legales. La web no automatiza este borrado: el
+responsable debe aplicarlo en Gmail. Revisar la política si cambian la aplicación,
+los proveedores o las prácticas de soporte. La política no sustituye asesoramiento
+jurídico para otros requisitos de la actividad del titular.
+
+Fuentes consultadas el 11 de diciembre de 2026: RGPD (artículos 6, 13 y derechos),
+política y marcos de transferencia de Google, privacidad y documentación de GitHub Pages.
+La app no transmite los nombres o turnos al desarrollador. El correo y los registros
+técnicos del alojamiento se describen por separado para no confundirlos con ese uso local.

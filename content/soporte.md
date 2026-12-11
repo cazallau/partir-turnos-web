@@ -50,7 +50,6 @@ Es una breve vibración que confirma algunas acciones. Puedes desactivarla en Aj
 El cálculo funciona sin conexión. Enviar un correo o compartir mediante servicios
 en línea puede requerir conexión según la aplicación elegida.
 
----
+## Privacidad
 
-Documento preparado para publicar como página de soporte. **Todavía no tiene URL
-pública.** Añadir un enlace a la política de privacidad definitiva antes de publicarlo.
+Consulta nuestra [política de privacidad](../privacidad/) para conocer el tratamiento local de los datos y de los mensajes enviados a soporte.
