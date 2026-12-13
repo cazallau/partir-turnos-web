@@ -1,18 +1,18 @@
 # Política de privacidad
 
-Partir Turnos · Última actualización: 12 de diciembre de 2026.
+Partir Turnos · Última actualización: 13 de diciembre de 2026.
 
 ## Responsable y contacto
 
 El responsable de los tratamientos descritos en esta política es Antonio Jesús Cazalla Ureña, que actúa desde España. Puedes contactar para soporte y cuestiones de privacidad en [cazallauapps@gmail.com](mailto:cazallauapps@gmail.com).
 
-Esta política distingue el cálculo local de turnos, la analítica opcional, los anuncios de demostración, las funciones de alarma, la correspondencia de soporte y la visita a esta web. Las funciones disponibles dependen de la versión instalada. Esta actualización describe también las funciones incorporadas a la versión en desarrollo; no implica que ya estén disponibles en el App Store.
+Esta política distingue el cálculo local de turnos, la analítica opcional, la publicidad de Google AdMob, las funciones de alarma, la correspondencia de soporte y la visita a esta web. Las funciones disponibles dependen de la versión instalada. Esta actualización describe también las funciones incorporadas a la versión en desarrollo; no implica que ya estén disponibles en el App Store.
 
 ## Datos utilizados en la app
 
 Partir Turnos permite introducir fechas, horas y nombres opcionales para dividir un periodo y sortear los participantes entre los turnos. Los cálculos y el sorteo se realizan en tu dispositivo. No necesitas crear una cuenta. La aplicación no envía esos nombres, horarios o resultados al desarrollador ni a servidores propios.
 
-Los nombres y resultados se mantienen en memoria durante la sesión, sin historial permanente. La preferencia de respuesta háptica y la decisión sobre analítica se guardan localmente. La app no necesita acceder a contactos, ubicación del dispositivo, cámara ni micrófono para calcular turnos. Las conexiones de los servicios opcionales descritos a continuación son distintas del cálculo local.
+Los nombres y resultados se mantienen en memoria durante la sesión, sin historial permanente. La preferencia de respuesta háptica y la decisión sobre analítica se guardan localmente. La app no necesita acceder a contactos, ubicación del dispositivo, cámara ni micrófono para calcular turnos. Las conexiones de los servicios descritos a continuación son distintas del cálculo local.
 
 ## Compartir resultados
 
@@ -32,23 +32,21 @@ Al retirar el consentimiento se detienen los nuevos envíos analíticos y se rei
 
 Hemos configurado Google Analytics para conservar los datos detallados de eventos y usuarios durante 14 meses, sin reiniciar el plazo de los datos de usuario cuando se produce nueva actividad. Esta configuración se guardó el 12 de diciembre de 2026 y Google indica que los cambios pueden tardar 24 horas en aplicarse. La eliminación se realiza conforme a los procesos de Google Analytics. Este límite no se aplica a la mayoría de los informes estándar basados en datos agregados, que pueden conservarse durante más tiempo. Consulta los [controles de conservación de Google Analytics](https://support.google.com/analytics/answer/7667196?hl=es) y la [información de privacidad de Firebase](https://firebase.google.com/support/privacy). No conservamos una base de datos propia adicional con estos eventos.
 
-## Publicidad de demostración
+## Publicidad con Google AdMob
 
-La versión en desarrollo incorpora banners de prueba de Google AdMob. No generan ingresos y no son anuncios comerciales de producción. Solo se solicitan después de que actives voluntariamente las pruebas tras leer la explicación de la app. Esta activación es independiente del consentimiento de analítica y dura la sesión.
+La versión 1.0 para el App Store puede mostrar banners en las pantallas de inicio y resultados. Puedes calcular y compartir turnos sin aceptar la analítica y aunque no se cargue ningún anuncio. No proporcionamos a AdMob los nombres de los participantes, sus horarios ni el contenido que compartes.
 
-Aunque el anuncio sea de prueba, el SDK de Google Mobile Ads realiza conexiones con Google y puede tratar dirección IP, identificadores de dispositivo o instalación, datos de rendimiento y diagnósticos e información sobre anuncios e interacciones. No le proporcionamos los nombres ni los horarios de los turnos. Solicitamos anuncios no personalizados y desactivamos el identificador propio del editor; esto no significa que el SDK no trate datos.
+Al iniciar la app, la plataforma de consentimiento de Google (UMP) consulta si debe mostrar un formulario según la región y las preferencias guardadas. Si se muestra, puedes consentir, rechazar o gestionar las opciones. Esta decisión es independiente de la analítica. Cuando corresponda, puedes revisar o retirar tu consentimiento en «Ajustes → Opciones de privacidad publicitaria». Los cambios se aplican a las solicitudes posteriores y no eliminan automáticamente datos ya enviados.
 
-La activación voluntaria es la base de consentimiento para solicitar estas pruebas. En Ajustes puedes pulsar «Detener anuncios de prueba» para retirar los banners y detener nuevas solicitudes publicitarias. Esto no desinstala ni desinicializa el SDK ni borra información ya transmitida. Al reiniciar la app, las pruebas vuelven a estar desactivadas. El tratamiento y conservación por Google se describen en su [política de privacidad](https://policies.google.com/privacy?hl=es) y en la [declaración de datos del SDK de AdMob](https://developers.google.com/admob/ios/privacy/data-disclosure?hl=es).
+La app solo inicia la solicitud de anuncios si UMP lo permite. Solicitamos anuncios no personalizados incluso si aceptas. Si rechazas, Google puede servir anuncios limitados cuando se cumplan las condiciones aplicables, o no servir ninguno. La app desactiva el identificador propio del editor y no solicita a iOS permiso para rastrearte entre aplicaciones.
 
-Antes de distribuir una versión con publicidad comercial se actualizarán esta información y el mecanismo de consentimiento correspondiente. El modo de demostración no sustituye a la configuración de consentimiento publicitario de producción.
+Para gestionar el consentimiento, entregar y medir los anuncios, diagnosticar errores y prevenir fraudes, los servicios de Google pueden tratar la dirección IP y la ubicación aproximada derivada de ella, información técnica e identificadores disponibles de la app o dispositivo, datos de rendimiento, diagnósticos e interacciones con los anuncios. Los anuncios no personalizados no implican ausencia de tratamiento de datos. En algunos supuestos de publicidad limitada programática, Google puede usar almacenamiento local para detectar tráfico no válido.
+
+El formulario, cuando se muestra, ofrece información sobre los proveedores, las finalidades y las bases de tratamiento que declaran, así como las opciones de consentimiento u oposición. Puedes consultar la [declaración de datos del SDK de AdMob](https://developers.google.com/admob/ios/privacy/data-disclosure?hl=es), las [condiciones de los anuncios limitados](https://support.google.com/admob/answer/10105530?hl=es) y la [política de privacidad de Google](https://policies.google.com/privacy?hl=es). La conservación de estos datos por Google no se rige por el plazo de 14 meses configurado para la analítica opcional.
 
 ## Alarmas y avisos locales
 
-Las funciones de alarmas y avisos están actualmente desactivadas en el código de la versión en desarrollo: no se muestran sus opciones ni se programan nuevas alarmas o notificaciones desde esa versión.
-
-En versiones que las habiliten, puedes elegir un aviso al finalizar el turno, cinco o diez minutos antes. Con iOS 26 o posterior se utiliza AlarmKit, previa autorización; en sistemas anteriores se utilizan notificaciones locales con sus permisos correspondientes. La app conserva localmente el identificador de la alarma, número de turno, fecha y antelación, sin incluir nombres de participantes. El sistema gestiona su entrega; no se necesita un servidor del desarrollador.
-
-Las alarmas previamente programadas pueden permanecer en iOS aunque se desactive la función en una actualización. Desactivar el flag de la app no equivale a cancelarlas. Cuando la gestión esté disponible, pueden cancelarse desde «Ajustes → Alarmas y avisos». Si no puedes acceder a esa opción, contacta con soporte. Los registros locales se utilizan para prestar la función solicitada y gestionar las alarmas; no se envían como un historial de turnos al desarrollador.
+La versión 1.0 para el App Store no ofrece alarmas ni programa avisos de finalización de turno.
 
 ## Consultas de soporte
 
@@ -60,7 +58,7 @@ Conservamos los correos de soporte durante la gestión de la consulta y, como m�
 
 ## Proveedores y transferencias internacionales
 
-Google presta los servicios opcionales de Analytics y publicidad descritos arriba, además de Gmail para soporte. Sus funciones y responsabilidades dependen del servicio y de sus condiciones aplicables. Consulta también [cómo usa Google la información de aplicaciones que utilizan sus servicios](https://policies.google.com/technologies/partner-sites?hl=es). No incorporamos Firebase Authentication, Firestore ni un registro de usuarios para calcular turnos.
+Google presta los servicios de analítica opcional y publicidad descritos arriba, además de Gmail para soporte. Sus funciones y responsabilidades dependen del servicio y de sus condiciones aplicables. Consulta también [cómo usa Google la información de aplicaciones que utilizan sus servicios](https://policies.google.com/technologies/partner-sites?hl=es). No incorporamos Firebase Authentication, Firestore ni un registro de usuarios para calcular turnos.
 
 El buzón de soporte es una cuenta de Gmail de Google. Google interviene en la prestación del correo y trata información conforme a sus condiciones y a su [política de privacidad](https://policies.google.com/privacy?hl=es). No vendemos los datos de las consultas ni los cedemos para publicidad. Podrán comunicarse a autoridades cuando exista una obligación legal.
 
@@ -74,7 +72,7 @@ El código de esta web no instala cookies, no utiliza almacenamiento local, no i
 
 ## Conservación de los datos locales
 
-Puedes modificar o borrar los nombres introducidos en la app. Los resultados no se guardan como historial permanente. La decisión de consentimiento se conserva hasta que la cambies o se borren los datos de la app. Los registros de alarmas se utilizan para gestionar las alarmas existentes y se actualizan al programarlas o cancelarlas. Al eliminar la aplicación se eliminan sus preferencias y registros locales, sin perjuicio de copias del sistema que tú gestiones. Esto no elimina automáticamente los datos alojados en Google. Las copias que compartas deben gestionarse en su destino. El responsable no puede consultar ni borrar desde sus servidores los nombres o turnos de tu dispositivo porque no los recibe.
+Puedes modificar o borrar los nombres introducidos en la app. Los resultados no se guardan como historial permanente. La elección sobre analítica se conserva hasta que la cambies o se borren los datos de la app. Las preferencias de publicidad pueden revisarse o caducar. La aplicación también guarda contadores y fechas locales para decidir cuándo solicitar una valoración en el App Store. Al eliminar la aplicación se eliminan sus preferencias y registros locales, sin perjuicio de copias del sistema que tú gestiones. Esto no elimina automáticamente los datos alojados en Google. Las copias que compartas deben gestionarse en su destino. El responsable no puede consultar ni borrar desde sus servidores los nombres o turnos de tu dispositivo porque no los recibe.
 
 ## Tus derechos
 
