@@ -1,6 +1,6 @@
 # Política de privacidad
 
-Partir Turnos · Última actualización: 13 de diciembre de 2026.
+Partir Turnos · Versión 1.0 (5) · Última actualización: 13 de diciembre de 2026.
 
 ## Responsable y contacto
 
@@ -36,9 +36,29 @@ Hemos configurado Google Analytics para conservar los datos detallados de evento
 
 La versión 1.0 para el App Store puede mostrar banners en las pantallas de inicio y resultados. Puedes calcular y compartir turnos sin aceptar la analítica y aunque no se cargue ningún anuncio. No proporcionamos a AdMob los nombres de los participantes, sus horarios ni el contenido que compartes.
 
-Al iniciar la app, la plataforma de consentimiento de Google (UMP) consulta si debe mostrar un formulario según la región y las preferencias guardadas. Si se muestra, puedes consentir, rechazar o gestionar las opciones. Esta decisión es independiente de la analítica. Cuando corresponda, puedes revisar o retirar tu consentimiento en «Ajustes → Opciones de privacidad publicitaria». Los cambios se aplican a las solicitudes posteriores y no eliminan automáticamente datos ya enviados.
+### Cuándo pueden personalizarse los anuncios
 
-La app solo inicia la solicitud de anuncios si UMP lo permite. Solicitamos anuncios no personalizados incluso si aceptas. Si rechazas, Google puede servir anuncios limitados cuando se cumplan las condiciones aplicables, o no servir ninguno. La app desactiva el identificador propio del editor y no solicita a iOS permiso para rastrearte entre aplicaciones.
+A partir de la compilación 1.0 (5), los anuncios solo pueden personalizarse si das **dos autorizaciones independientes**. Ninguna activa la analítica opcional de Firebase.
+
+**1. Preferencias de Google.** Al iniciar la app, la plataforma de consentimiento de Google (UMP) comprueba si debe mostrar un formulario según tu región y tus preferencias guardadas. Si se muestra, puedes aceptar, rechazar o gestionar las opciones. La app solo solicita anuncios si UMP lo permite.
+
+**2. Permiso de rastreo de Apple.** Si en el formulario europeo permites que Google cree un perfil publicitario y seleccione anuncios personalizados, y se cumplen las demás condiciones para personalizarlos, Partir Turnos puede solicitar el permiso de rastreo de Apple (App Tracking Transparency). El aviso solo se solicita si iOS aún no tiene una decisión y permite mostrarlo.
+
+Solo con ambas autorizaciones, Google AdMob puede utilizar el identificador de publicidad del dispositivo (IDFA) y combinar información de tu actividad con datos de apps o sitios web de otras empresas para personalizar anuncios y medir su rendimiento. La personalización es opcional y se basa en tu consentimiento. Partir Turnos no lee directamente el IDFA. El identificador propio del editor de AdMob permanece desactivado.
+
+### Qué ocurre si no aceptas
+
+Si rechazas la personalización en el formulario, deniegas el rastreo en iOS o falta alguna autorización, la app no solicita publicidad personalizada. Según tus preferencias y la disponibilidad, Google puede mostrar anuncios no personalizados, anuncios limitados o ninguno. Si falla la comprobación de consentimiento, la app no solicita anuncios. Puedes calcular y compartir turnos igualmente.
+
+### Cómo cambiar o retirar tus permisos
+
+**En Partir Turnos:** abre «Ajustes → Publicidad → Opciones de privacidad publicitaria» para cambiar tus preferencias de Google cuando esa opción esté disponible.
+
+**En el iPhone o iPad:** ve a «Ajustes → Privacidad y seguridad → Rastreo» para [gestionar el permiso de Apple](https://support.apple.com/es-es/102420). Al volver a la app, esta revisa el permiso de iOS.
+
+Retirar cualquiera de las dos autorizaciones impide que la app siga solicitando personalización. No borra automáticamente los datos tratados con anterioridad.
+
+### Datos que pueden tratar los servicios publicitarios
 
 Para gestionar el consentimiento, entregar y medir los anuncios, diagnosticar errores y prevenir fraudes, los servicios de Google pueden tratar la dirección IP y la ubicación aproximada derivada de ella, información técnica e identificadores disponibles de la app o dispositivo, datos de rendimiento, diagnósticos e interacciones con los anuncios. Los anuncios no personalizados no implican ausencia de tratamiento de datos. En algunos supuestos de publicidad limitada programática, Google puede usar almacenamiento local para detectar tráfico no válido.
 
@@ -78,7 +98,7 @@ Puedes modificar o borrar los nombres introducidos en la app. Los resultados no 
 
 En relación con los datos personales que tratamos, puedes solicitar acceso, rectificación, supresión, limitación del tratamiento, oposición y portabilidad cuando se cumplan los requisitos legales de cada derecho. Escribe a [cazallauapps@gmail.com](mailto:cazallauapps@gmail.com) indicando tu solicitud. Si fuera necesario verificar tu identidad, se pedirá únicamente la información proporcionada y necesaria para hacerlo.
 
-Puedes presentar una reclamación ante la [Agencia Española de Protección de Datos](https://www.aepd.es/) o ante la autoridad de control que resulte competente. No realizamos perfiles de usuarios ni decisiones automatizadas con efectos jurídicos o significativamente similares sobre ellos. El sorteo de nombres solo organiza los turnos solicitados.
+Puedes presentar una reclamación ante la [Agencia Española de Protección de Datos](https://www.aepd.es/) o ante la autoridad de control que resulte competente. El responsable de Partir Turnos no crea perfiles propios ni toma decisiones automatizadas con efectos jurídicos o similares. La posible personalización publicitaria por Google se describe en el apartado de publicidad. El sorteo de nombres solo organiza los turnos solicitados.
 
 ## Cambios de esta política
 
